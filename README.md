@@ -15,7 +15,7 @@ I am a Final Year B.Sc. Computer Science student interested in Data Science, Art
 - Exploratory Data Analysis (EDA)
 - Machine Learning (Learning)
 
-##My Projects
+## My Projects
 
 ##1. Titanic Dataset - Exploratory Data Analysis (EDA)
 
