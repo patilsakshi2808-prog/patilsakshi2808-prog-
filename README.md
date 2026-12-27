@@ -26,7 +26,7 @@ My Projects
 
 Technologies:Python, Pandas, Matplotlib, Google Colab
 
-GitHub Project: [Add your Titanic Repository Link Here]
+GitHub Project: [https://github.com/patilsakshi2808-prog/Titanic-EDA-Project]
 
 Currently Learning
 
